@@ -9,7 +9,7 @@
 
 ### 搭建方式： 
 
-### 第一步，访问http://jekyllthemes.org/，
+### 第一步，访问http://jekyllthemes.org/
 
 ### 第二步，选择一个你喜欢的博客模板，点击
 ![](https://github.com/KamyoChae/Blog-on-github/blob/master/assets/img/myImages/%E7%AC%AC%E4%B8%80%E6%AD%A5.JPG)
